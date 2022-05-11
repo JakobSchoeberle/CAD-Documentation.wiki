@@ -32,8 +32,7 @@ verification, you can go to step 3 and set up the VPN while you wait.
 ## Step 2 - Autodesk Software
 
 Step A: Go to
-https://www.autodesk.com/education/edu-software/overview?sorting=featured&filters=individual
-#card-adstpr
+https://www.autodesk.com/education/edu-software/overview?sorting=featured&filters=individual#card-adstpr
 
 Step B: Find “Inventor Professional” click “Get Product” choose 2022 and click
 install.(Follow all the instructions to install)
@@ -51,7 +50,7 @@ instructions to install)
 (This is what allows your computer to communicate with the vault server. It is not
 like a standard vpn, this will only affect your connection with the vault server.)
 
-Step A: Download and install ZeroTier at https://www.zerotier.com/download/
+Step A: [Download](https://www.zerotier.com/download/) and install ZeroTier
 
 Step B: Go to the ZeroTier control panel(you may have to open it from the right hand
 corner of your taskbar)
