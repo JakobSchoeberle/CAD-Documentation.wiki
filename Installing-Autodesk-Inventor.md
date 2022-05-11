@@ -107,7 +107,7 @@ Step B: Go to the Content Center Tab
 Step C: At the bottom under select “Autodesk Vault Server” and check the box for
 “Check all Families for Library updates”
 
-## Step 8 - Start CADing that robot
+## Step 8 - Start designing in Inventor
 
 
 
