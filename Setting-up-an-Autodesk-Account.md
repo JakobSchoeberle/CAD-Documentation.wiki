@@ -1,6 +1,8 @@
 ## Prerequisites
 
-* Working email 
+* An email
+
+* Student ID 
 
 ## Step 1 - Create Autodesk Account 
 
