@@ -1,4 +1,4 @@
-## prerequisites
+## Prerequisites
 
 ## Step 3 - VPN
 
