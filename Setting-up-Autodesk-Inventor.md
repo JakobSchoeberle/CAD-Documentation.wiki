@@ -1,6 +1,6 @@
 ## Prerequisites
 
-* Autodesk Account (Student or Educator) - If not please use [[Setting up a Autodesk Account]]
+* Autodesk Account (Student or Educator) - If not please use [[Setting up an Autodesk Account]]
 
 ## Downloading and Installing
 
