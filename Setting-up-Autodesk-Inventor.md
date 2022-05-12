@@ -22,6 +22,6 @@ instructions to install)
 
 ## What's next?
 
-[[Setting up Autodesk Vault]]
+* [[Setting up Autodesk Vault]]
 
-[[Using Autodesk Inventor]]
+* [[Using Autodesk Inventor]]
