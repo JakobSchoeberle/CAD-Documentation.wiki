@@ -89,6 +89,8 @@ Step E: Set Vault to “FRC 4931 - Edwardsville Tech”
 Step F: Hit “OK” and you should load in and see our files in the left hand side of the
 window.
 
+[[https://github.com/JakobSchoeberle/CAD-Wiki/blob/main/Log%20In.png]]
+
 ## Step 6 - Set up Inventor Project file from vault
 
 Step A: (close inventor if it’s already open) In Vault Navigate to Vault Explorer ($)/CAD
