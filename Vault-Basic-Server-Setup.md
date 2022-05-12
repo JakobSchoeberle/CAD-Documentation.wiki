@@ -1,6 +1,6 @@
-## Why use Vault?
+## What is Vault?
 
-## Can I use Vault?
+## Why use Vault?
 
 ## What hardware do I need?
 
