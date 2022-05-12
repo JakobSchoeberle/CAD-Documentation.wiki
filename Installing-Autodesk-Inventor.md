@@ -100,6 +100,12 @@ Inventor
 Step B: In the top left hand corner of the screen, under “Get Started” click “Projects”. It
 should open a window like this.
 
+[[https://github.com/JakobSchoeberle/CAD-Wiki/blob/main/Projects.png]]
+
+Under this window you should see the FRC 4931 - Edwardsville Tech Make sure that has a check mark next to it if not you can do that by double clicking it This has now set your project to our vault project. You will need to use this project any time you are using vault. You can switch back to the default project by simply clicking on the checkmark next to default project on the Inventor home screen(make sure no parts, assemblies, etc are open in Inventor for it to switch).
+
+[[https://github.com/JakobSchoeberle/CAD-Wiki/blob/main/Inventor%20home.png]]
+
 ## Step 7 - Set Up Content Center in Inventor
 
 Step A: Under File go to Options(at the bottom of the drop down)
@@ -108,6 +114,8 @@ Step B: Go to the Content Center Tab
 
 Step C: At the bottom under select “Autodesk Vault Server” and check the box for
 “Check all Families for Library updates”
+
+[[https://github.com/JakobSchoeberle/CAD-Wiki/blob/main/Application%20Options.png]]
 
 ## Step 8 - Start designing in Inventor
 
