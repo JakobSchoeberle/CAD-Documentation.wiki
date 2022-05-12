@@ -55,7 +55,7 @@ Step A: [Download](https://www.zerotier.com/download/) and install ZeroTier
 Step B: Go to the ZeroTier control panel(you may have to open it from the right hand
 corner of your taskbar)
 
-Step C: Add the Network ID [ID] at the bottom and hit Join Network.
+Step C: Add the Network ID [Given ID] at the bottom and hit Join Network.
 
 Step D: Find your network ID at the top of the screen(Ex: a245733897). You can copy it
 by going to the right-hand side of the windows taskbar, clicking on the zerotier icon, and left
@@ -82,7 +82,7 @@ Step B: Open The Vault Basic Client.
 
 Step C: Set “Authentication” to “Autodesk ID”
 
-Step D: Set server to [ip]
+Step D: Set server to [Given IP]
 
 Step E: Set Vault to “FRC 4931 - Edwardsville Tech”
 
