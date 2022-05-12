@@ -28,3 +28,7 @@ Step J: Click any of the “Get started” buttons. It will have you upload proo
 if you’re a mentor do your mentor stuff). It may take a while to verify but once that’s done your
 account should be all set up!(finally, geez why is this so hard) If you’re waiting for your account
 verification, you can go to step 3 and set up the VPN while you wait.
+
+## What's next?
+
+[[Setting up Autodesk Inventor]]
