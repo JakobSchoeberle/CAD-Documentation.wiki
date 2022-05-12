@@ -1,3 +1,5 @@
+## prerequisites
+
 ## Step 3 - VPN
 
 (This is what allows your computer to communicate with the vault server. It is not
