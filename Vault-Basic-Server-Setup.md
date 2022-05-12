@@ -6,6 +6,8 @@
 
 ## Disclaimer
 
+## Prerequisites
+
 ## Downloading and Installing Vault Server
 
 ## Setting up Vault Server
