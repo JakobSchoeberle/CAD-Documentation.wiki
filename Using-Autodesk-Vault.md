@@ -8,5 +8,3 @@
 
 ## What's next?
 
-[[Using Autodesk Vault]]
-
