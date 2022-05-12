@@ -7,7 +7,7 @@ You can do this here [[Setting up Autodesk Inventor]].
 
 ## Downloading and Installing
 
-## Step 3 - VPN
+## VPN
 
 (This is what allows your computer to communicate with the vault server. It is not
 like a standard vpn, this will only affect your connection with the vault server.)
@@ -22,8 +22,6 @@ Step C: Add the Network ID [Given ID] at the bottom and hit Join Network.
 Step D: Find your network ID at the top of the screen(Ex: a245733897). You can copy it
 by going to the right-hand side of the windows taskbar, clicking on the zerotier icon, and left
 clicking on “My Address”.
-
-## Step 4 - Slack Message
 
 Send Jakob these three things:
 
@@ -53,7 +51,7 @@ window.
 
 [[https://github.com/JakobSchoeberle/CAD-Wiki/blob/main/Log%20In.png]]
 
-## Step 6 - Set up Inventor Project file from vault
+## Step 6 - Set up Inventor Project file from Vault
 
 Step A: (close inventor if it’s already open) In Vault Navigate to Vault Explorer ($)/CAD
 Models and double click the file called FRC 4931 - Edwardsville Tech.ipj. This should open
