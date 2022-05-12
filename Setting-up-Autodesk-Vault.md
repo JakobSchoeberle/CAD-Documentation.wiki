@@ -1,5 +1,10 @@
 ## Prerequisites
 
+If you don't have a student or educator Autodesk account please follow [[Setting up an Autodesk Account]]
+
+While it's not required for vault you might want Inventor so that you can use the files on the vault server
+if you don't have Inventor then please follow [[Setting up Autodesk Inventor]]
+
 ## Step 3 - VPN
 
 (This is what allows your computer to communicate with the vault server. It is not
