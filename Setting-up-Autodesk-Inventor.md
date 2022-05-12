@@ -1,4 +1,4 @@
-## Step 2 - Autodesk Software
+## Step 1 - Autodesk Software
 
 Step A: Go to
 https://www.autodesk.com/education/edu-software/overview?sorting=featured&filters=individual#card-adstpr
@@ -14,6 +14,6 @@ Step D: Scroll to “Inventor Professional” click view downloads.
 Step E: Under “Vault Basic-Client” choose 2022 and click “Install Now”.(Follow all the
 instructions to install)
 
-## Step 3 - Next
+## What's next?
 
 [[Setting up Autodesk Vault]]
