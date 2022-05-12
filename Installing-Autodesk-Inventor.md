@@ -65,11 +65,11 @@ clicking on “My Address”.
 
 Send Jakob these three things:
 
-Name: John Doe
+* **Name:**John Doe
 
-Autodesk Email: JohnDoe@gmail.com
+* **Your Autodesk Email:**(Ex. JohnDoe@email.com)
 
-Your ZeroTier Address: (Ex. a36d93jfe98)
+* **Your ZeroTier Address:**(Ex. a36d93jfe98)
 
 Wait for Jakob to tell you that you are good to go
 
