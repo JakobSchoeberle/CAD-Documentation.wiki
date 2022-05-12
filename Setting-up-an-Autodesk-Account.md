@@ -1,3 +1,7 @@
+## Prerequisites
+
+* Working email 
+
 ## Step 1 - Create Autodesk Account 
 
 Step A: Go to https://manage.autodesk.com/home/
