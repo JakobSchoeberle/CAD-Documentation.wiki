@@ -1,4 +1,4 @@
-## What is Vault
+## What is Vault?
 
 ## Basic Use
 
