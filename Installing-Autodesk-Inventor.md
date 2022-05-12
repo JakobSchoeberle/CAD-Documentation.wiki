@@ -67,7 +67,7 @@ Send Jakob these three things:
 
 * **Name:** John Doe
 
-* **Your Autodesk Email:** (Ex. JohnDoe@email.com)
+* **Your Autodesk Email:** (Ex. JohnDoeAemail.com)
 
 * **Your ZeroTier Address:** (Ex. a36d93jfe98)
 
