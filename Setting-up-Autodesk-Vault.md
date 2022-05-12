@@ -5,6 +5,8 @@ If you don't have a student or educator Autodesk account please follow [[Setting
 While it's not required for Vault you might want Inventor so that you can use the files on the Vault Server. 
 You can do this here [[Setting up Autodesk Inventor]].
 
+## Downloading and Installing
+
 ## Step 3 - VPN
 
 (This is what allows your computer to communicate with the vault server. It is not
