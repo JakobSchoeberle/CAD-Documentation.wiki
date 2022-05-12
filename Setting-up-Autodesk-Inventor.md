@@ -1,6 +1,6 @@
 ## Prerequisites
 
-If you don't have a student or educator Autodesk account please follow [[Setting up an Autodesk Account]]
+* Autodesk Account (Student or Educator) [[Setting up an Autodesk Account]]
 
 ## Step 1 - Autodesk Software
 
