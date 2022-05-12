@@ -1,14 +1,14 @@
-## What is Vault?
+## What is Vault Server?
 
-## Why use Vault?
+## Why use Vault Server?
 
 ## What hardware do I need?
 
-## Downloading and Installing Vault
+## Downloading and Installing Vault Server
 
-## Setting up Vault
+## Setting up Vault Server
 
-## Configuring Vault
+## Configuring Vault Server
 
 ## Common Problems
 
