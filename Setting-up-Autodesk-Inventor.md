@@ -1,4 +1,4 @@
-## prerequisites
+## Prerequisites
 
 ## Step 1 - Autodesk Software
 
