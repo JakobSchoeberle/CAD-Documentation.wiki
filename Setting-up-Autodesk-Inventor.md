@@ -2,7 +2,7 @@
 
 * Autodesk Account (Student or Educator) [[Setting up an Autodesk Account]]
 
-## Step 1 - Autodesk Software
+## Downloading and Installing
 
 Step A: Go to
 https://www.autodesk.com/education/edu-software/overview?sorting=featured&filters=individual#card-adstpr
