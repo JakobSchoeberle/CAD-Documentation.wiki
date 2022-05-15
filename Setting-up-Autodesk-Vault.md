@@ -7,6 +7,9 @@ You can do this here [[Setting up Autodesk Inventor]].
 
 ## Downloading and Installing
 
+Step E: Under “Vault Basic-Client” choose 2022 and click “Install Now”.(Follow all the
+instructions to install)
+
 ## VPN
 
 (This is what allows your computer to communicate with the vault server. It is not
