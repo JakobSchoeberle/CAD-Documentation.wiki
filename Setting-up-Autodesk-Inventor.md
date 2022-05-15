@@ -15,9 +15,7 @@ left hand side.
 
  4. Scroll to “Inventor Professional” click view downloads.
 
- 5. Scroll to “Inventor Professional” click view downloads.
-
- 6. Under “Inventor Professional” choose what version your team is using and click “Install Now”.
+ 5. Under “Inventor Professional” choose what version your team is using and click “Install Now”.
 
 ## Basic Setup
 
