@@ -6,7 +6,7 @@
 
 ## Step 1 - Creating an Autodesk Account 
 
- 1. Go to https://manage.autodesk.com/home/
+ 1. Go to [Autodesk - Account](https://manage.autodesk.com/home/)
 
  2. Click create account(if you don’t see create account, click sign in in the upper
 right hand of the screen and then click create account)
