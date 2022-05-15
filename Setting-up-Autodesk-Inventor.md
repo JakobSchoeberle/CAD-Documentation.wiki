@@ -10,7 +10,7 @@ https://www.autodesk.com/education/edu-software/overview?sorting=featured&filter
 Step B: Find “Inventor Professional” click “Get Product” choose 2022 and click
 install.(Follow all the instructions to install)
 
-Step C: Go to [Autodesk - Account](https://manage.autodesk.com/home/) click “Products and Services” on the
+Step C: Go to [Autodesk Account Settings](https://manage.autodesk.com/home/) click “Products and Services” on the
 left hand side.
 
 Step D: Scroll to “Inventor Professional” click view downloads.
