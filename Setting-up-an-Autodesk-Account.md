@@ -2,7 +2,7 @@
 
 * An email
 
-* Student ID 
+* Student ID
 
 ## Step 1 - Creating an Autodesk Account 
 
