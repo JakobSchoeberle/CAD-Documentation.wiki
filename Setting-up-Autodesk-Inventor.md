@@ -15,9 +15,6 @@ left hand side.
 
 Step D: Scroll to “Inventor Professional” click view downloads.
 
-Step E: Under “Vault Basic-Client” choose 2022 and click “Install Now”.(Follow all the
-instructions to install)
-
 ## Basic Setup
 
 ## What's next?
