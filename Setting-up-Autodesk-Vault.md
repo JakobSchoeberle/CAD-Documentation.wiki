@@ -12,7 +12,7 @@ left hand side.
 
  2. Scroll to “Inventor Professional” click view downloads.
 
- 3. Under “Vault Basic-Client” choose make sure to version your team is using and click “Install Now”.
+ 3. Under “Vault Basic-Client” choose what version your team is using and click “Install Now”.
 
 ## VPN
 
