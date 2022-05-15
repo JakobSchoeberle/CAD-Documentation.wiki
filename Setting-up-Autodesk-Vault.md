@@ -7,8 +7,12 @@ You can do this here [[Setting up Autodesk Inventor]].
 
 ## Downloading and Installing
 
-Step E: Under “Vault Basic-Client” choose 2022 and click “Install Now”.(Follow all the
-instructions to install)
+ 1. Go to [Autodesk Account Settings](https://manage.autodesk.com/home/) click “All Products and Services” under "Products and Services” on the
+left hand side.
+
+ 2. Scroll to “Inventor Professional” click view downloads.
+
+ 3. Under “Vault Basic-Client” choose make sure to version your team is using and click “Install Now”.
 
 ## VPN
 
