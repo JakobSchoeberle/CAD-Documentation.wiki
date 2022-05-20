@@ -75,7 +75,7 @@ Make sure that has a check mark next to it if not you can do that by double clic
 
 This has now set your project to our vault project. You will need to use this project any time you are using vault. You can switch back to the default project by simply clicking on the checkmark next to default project on the Inventor home screen(make sure no parts, assemblies, etc are open in Inventor for it to switch).
 
-[[https://github.com/JakobSchoeberle/CAD-Wiki/blob/main/Inventor%20home.png]]
+[[https://github.com/JakobSchoeberle/CAD-Wiki/blob/main/wiki/images/Inventor%20home.png]]
 
 ## Step 7 - Set Up Content Center in Inventor
 
