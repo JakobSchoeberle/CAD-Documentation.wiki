@@ -1,5 +1,6 @@
 ## FRC 4931
+ Everything CAD for FRC 4931
 
-FRC 4931's home for CAD Docs
+This is intended as a one stop shop for any and all CADing Questions for the team 
 
 ## Disclaimer 
