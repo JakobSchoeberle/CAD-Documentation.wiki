@@ -1,4 +1,4 @@
-## What is Vault?
+## What is Vault Server?
 
 Vault stores and controls all of your CAD files for a few Autodesk products one of witch we use called Inventor.
 
