@@ -1,6 +1,6 @@
 ## Prerequisites
 
-* Autodesk (Student or Educator) Account  - If not please use [[Setting up an Autodesk Account]]
+* Autodesk (Student or Educator) Account  - If not please use [[Setting up an Autodesk Account (OLD)]]
 
 ## Downloading and Installing
 
@@ -21,6 +21,4 @@ left hand side.
 
 ## What's next?
 
-* [[Setting up Autodesk Vault]]
-
-* [[Using Autodesk Inventor]]
+* [[Setting up Autodesk Vault (OLD)]]
