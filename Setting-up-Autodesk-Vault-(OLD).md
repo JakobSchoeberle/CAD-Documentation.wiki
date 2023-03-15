@@ -1,9 +1,9 @@
 ## Prerequisites
 
-If you don't have a student or educator Autodesk account please follow [[Setting up an Autodesk Account]]
+If you don't have a student or educator Autodesk account please follow [[Setting up an Autodesk Account (OLD)]]
 
 While it's not required for Vault you might want Inventor so that you can use the files on the Vault Server. 
-You can do this here [[Setting up Autodesk Inventor]].
+You can do this here [[Setting up Autodesk Inventor (OLD)]].
 
 ## Downloading and Installing
 
@@ -88,9 +88,6 @@ Step C: At the bottom under select “Autodesk Vault Server” and check the box
 
 [[https://github.com/JakobSchoeberle/CAD-Documentation/blob/main/Wiki/Images/Application%20Options.png]]
 
-## What's next?
 
-[[Using Autodesk Inventor]]
 
-[[Using Autodesk Vault]]
 
