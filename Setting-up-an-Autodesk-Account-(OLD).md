@@ -39,4 +39,4 @@ verification, you can go to step 3 and set up the VPN while you wait.
 
 ## What's next?
 
-[[Setting up Autodesk Inventor]]
+[[Setting up Autodesk Inventor (OLD)]]
