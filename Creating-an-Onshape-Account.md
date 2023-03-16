@@ -8,7 +8,7 @@
 
  1. Go to [Onshape](https://www.onshape.com)
 
- 2. Click Create a Student Account
+ 2. Click Create a Student Account up in the top right
 
 [[https://github.com/JakobSchoeberle/CAD-Documentation/blob/main/Wiki/Images/MainPage.png]] 
  
