@@ -32,7 +32,7 @@
 
  4. Click CREATE ACCOUNT
 
-## Step 3 - Email Verification Activate.png
+## Step 3 - Email Verification Activate
 
  1. Go to the email you provided and click the link given
 
