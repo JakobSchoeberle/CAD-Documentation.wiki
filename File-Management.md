@@ -1,3 +1,0 @@
-## File Structures
-
-## Naming Conventions
